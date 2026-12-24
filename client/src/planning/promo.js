@@ -201,6 +201,14 @@ export const PROMOS = [
     cta: { label: 'Ouvrir la Boussole 4C', url: outil('Boussole 4C').url },
   },
   {
+    id: 'jeero', brand: 'insuffle', placements: ['succes', 'agenda'],
+    score: () => 18,
+    title: () => 'Après l\'atelier, il reste à faire.',
+    text: () => `${outil('Jeero').texte} Gratuit, comme cet outil.`,
+    why: () => 'Les décisions prises ont besoin d\'un suivi.',
+    cta: { label: 'Ouvrir Jeero', url: outil('Jeero').url },
+  },
+  {
     id: 'animer', brand: 'insuffle', placements: ['conception', 'agenda', 'succes', 'moment'],
     score: () => 20,
     title: () => 'Ce temps collectif, on peut aussi l\'animer.',
