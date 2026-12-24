@@ -51,6 +51,7 @@ export const OUTILS = [
   { titre: 'Timer visuel', url: 'https://timer.insuffle.com', texte: 'Un timer projetable pour vos ateliers.' },
   { titre: 'Boussole 4C', url: 'https://boussole.insuffle.com', texte: 'Cap, contraintes, capacités, cadence : le diagnostic en ligne.' },
   { titre: 'Flash CODIR', url: 'https://flash-codir.insuffle.com', texte: 'L\'autodiagnostic rapide d\'un comité de direction.' },
+  { titre: 'Jeero', url: 'https://jeero.insuffle.com', texte: 'Le suivi après l\'atelier : kanban, mur de post-its, wiki et feuille de route, sans compte.' },
 ];
 
 export const POSITIONNEMENT = [
